@@ -1,0 +1,15 @@
+# model-link configuration
+# cache_root is where the stable symlinks are created.
+cache_root = "~/.cache/model-link"
+
+[models.llama-3-8b]
+source = "~/models/llama-3-8b"
+required = true
+
+[models.mistral-7b]
+source = "~/models/mistral-7b"
+required = false
+
+[models.whisper-small]
+source = "/srv/models/whisper-small"
+required = false
